@@ -1,0 +1,8 @@
+KAYLLANE NAILS — SITE NOVO
+- Abra index.html para visualizar.
+- A logo está no arquivo logo-kayllane-nails.png.
+- Antes de publicar, abra script.js e configure WHATSAPP_NUMBER com DDI + DDD + telefone, somente números.
+- Opcional: configure INSTAGRAM_URL com o endereço do Instagram.
+- Edite serviços e textos no index.html conforme necessário.
+- O formulário encaminha a solicitação ao WhatsApp; a confirmação do horário é feita pela profissional.
+- Para publicar, envie todos os arquivos desta pasta para sua hospedagem.
